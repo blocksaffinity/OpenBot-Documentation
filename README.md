@@ -1,9 +1,10 @@
 # OpenBot documentation
-
 This repository contains the documentation site for [OpenBot](https://github.com/blocksaffinity/OpenBot), a modular Discord bot framework written in C#.
 
-## Run the docs locally
+## View the docs online
+Documentation is located at [blocksaffinity.com/OpenBot-Documentation/](https://blocksaffinity.com/OpenBot-Documentation/)
 
+## Run the docs locally
 Requirements: Node.js and npm.
 
 ```bash
@@ -18,7 +19,6 @@ npm run build
 ```
 
 ## Content
-
 Documentation pages live in `content/`. The site uses Docus, Nuxt Content, and Markdown with MDC components for its layout.
 
 - `content/index.md` is the homepage.
