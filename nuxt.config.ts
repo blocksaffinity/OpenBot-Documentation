@@ -3,6 +3,6 @@ export default defineNuxtConfig({
 
   site:
   {
-    url: 'blocksaffinity.github.io/docs'
+    url: 'https://blocksaffinity.com/OpenBot-Documentation/'
   }
 })
