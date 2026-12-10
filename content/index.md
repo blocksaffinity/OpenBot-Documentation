@@ -1,7 +1,7 @@
 ---
 seo:
   title: OpenBot documentation
-  description: Setup and developer documentation for the OpenBot Discord bot framework.
+  description: Setup, extension development, slash commands, and official extensions for OpenBot.
 ---
 
 ::u-page-hero
@@ -11,7 +11,7 @@ OpenBot
 #description
 A modular Discord bot framework written in C#.
 
-Use this guide to run OpenBot, configure your bot, or build an extension against the OpenBot API.
+Use this guide to run OpenBot, configure your bot, or build an extension with the OpenBot API.
 
 #links
   :::u-button
@@ -71,10 +71,22 @@ What you can do with OpenBot
   Build with the API
 
   #description
-  Use the OpenBot.API project for extension lifecycle hooks, configuration, module access, events, and logging.
+  Use the OpenBot.API project for extension lifecycle hooks, slash commands, configuration, module access, events, and logging.
+  :::
+
+  :::u-page-feature
+  ---
+  icon: i-lucide-terminal-square
+  to: /official-extensions
+  ---
+  #title
+  Official extensions
+
+  #description
+  Explore extensions for suggestions, polls, server tools, counting, welcome messages, and role permissions.
   :::
 ::
 
-::note
-OpenBot is currently in beta. Its APIs and configuration can change between releases.
+::tip
+See the [extension walkthrough](/essentials/extension), [slash command guide](/essentials/slash-commands), and [official extension catalog](/official-extensions) to start building or installing features.
 ::

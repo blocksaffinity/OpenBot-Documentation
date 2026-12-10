@@ -22,7 +22,8 @@ npm run build
 Documentation pages live in `content/`. The site uses Docus, Nuxt Content, and Markdown with MDC components for its layout.
 
 - `content/index.md` is the homepage.
-- `content/1.getting-started/` covers installation, runtime files, and troubleshooting.
-- `content/2.essentials/` covers extension development and the public API.
+- `content/1.getting-started/` covers installation, configuration, runtime files, modules, and troubleshooting.
+- `content/2.essentials/` covers extension development, slash commands, and the public API.
+- `content/3.extensions/` documents the official extension collection.
 
-OpenBot is in beta, so check the source repository when documentation depends on a specific API or runtime behavior.
+For details tied to a particular build, check the matching source code. API compatibility examples in these docs avoid pinning the pages to one release version.
