@@ -8,3 +8,4 @@
 - Added slash command authorization/cooldown and health/metrics guides.
 - Documented configuration validation and schema migrations.
 - Corrected extension reload and API compatibility guidance.
+- Updated the official extension install guide for automatic manifest copying.
