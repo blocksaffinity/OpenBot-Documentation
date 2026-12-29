@@ -1,7 +1,7 @@
 ---
 seo:
   title: OpenBot documentation
-  description: Setup, extension development, slash commands, and official extensions for OpenBot.
+  description: OpenBot 1.0.0 setup, extension development, slash commands, diagnostics, and official extensions.
 ---
 
 ::u-page-hero
@@ -9,7 +9,7 @@ seo:
 OpenBot
 
 #description
-A modular Discord bot framework written in C#.
+OpenBot 1.0.0 is a stable modular Discord bot framework written in C#/.NET.
 
 Use this guide to run OpenBot, configure your bot, or build an extension with the OpenBot API.
 
@@ -77,7 +77,7 @@ What you can do with OpenBot
   :::u-page-feature
   ---
   icon: i-lucide-terminal-square
-  to: /official-extensions
+  to: /extensions/official-extensions
   ---
   #title
   Official extensions
@@ -88,5 +88,5 @@ What you can do with OpenBot
 ::
 
 ::tip
-See the [extension walkthrough](/essentials/extension), [slash command guide](/essentials/slash-commands), and [official extension catalog](/official-extensions) to start building or installing features.
+See the [extension walkthrough](/essentials/extension), [slash command guide](/essentials/slash-commands), and [official extension catalog](/extensions/official-extensions) to start building or installing features.
 ::
